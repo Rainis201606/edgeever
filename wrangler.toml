@@ -23,13 +23,13 @@ run_worker_first = ["/api/*", "/mcp", "/mcp/*", "/.well-known/oauth-protected-re
 
 [[d1_databases]]
 binding = "DB"
-database_name = "edgeever"
+database_name = "edgeever2"
 database_id = "00000000-0000-0000-0000-000000000000"
 migrations_dir = "migrations"
 
 [[r2_buckets]]
 binding = "RESOURCES"
-bucket_name = "edgeever-resources"
+bucket_name = "edgeever-resources2"
 preview_bucket_name = "edgeever-resources-preview"
 
 [observability]
