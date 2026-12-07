@@ -6,11 +6,11 @@ import { resolve } from "node:path";
 export const PLACEHOLDER_D1_ID = "00000000-0000-0000-0000-000000000000";
 
 const REPOSITORY_WRANGLER_VALUES = {
-  name: "edgeever",
+  name: "edgeever2",
   workers_dev: "true",
-  database_name: "edgeever",
+  database_name: "edgeever2",
   database_id: PLACEHOLDER_D1_ID,
-  bucket_name: "edgeever-resources",
+  bucket_name: "edgeever-resources2",
   preview_bucket_name: "edgeever-resources-preview",
 };
 const REPOSITORY_WRANGLER_SHA256 = "2b80f4dc526788f2c5c95d22b2ac80b10f2e684b23a0f20754511455f93b527f";
